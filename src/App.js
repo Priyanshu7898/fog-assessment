@@ -1,10 +1,9 @@
-import React from "react";
-import PatternGrid from "./PatternGrid";
+import PatternGrid from './PatternGrid';
 
 function App() {
   return (
-    <div>
-      <PatternGrid />
+    <div className="App">
+      <PatternGrid rows={20} cols={10} />
     </div>
   );
 }
